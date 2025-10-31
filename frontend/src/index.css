@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small extra: better typography */
+.prose img { border-radius: 0.5rem }
+/* adjust container width if you want */
