@@ -5,8 +5,8 @@ const cors = require('cors');
 const mongoose = require('mongoose');
 const fs = require('fs');
 const path = require('path');
-const topicRoutes = require('./routes/topicRoutes');
-const authRoutes = require('./routes/authRoutes');
+const topicRoutes = require('./Routes/topicRoutes');
+const authRoutes = require('./Routes/authRoutes');
 
 const app = express();
 app.use(cors());
